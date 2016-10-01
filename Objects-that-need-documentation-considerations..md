@@ -9,7 +9,7 @@ Documentation is composite of multiple [elements](elements).  Documentation also
     - acceptable classes
   + return value
   + see also / related functions.
-  + what sort of function am I; regular function, class method, S3methods, etc.
+  + what sort of function am I; regular function, class method, S3methods, localized, etc.
 * S3 classes
 * S4 classes
 * Reference Classes
@@ -18,5 +18,12 @@ Documentation is composite of multiple [elements](elements).  Documentation also
 * data.frames
   + variables
   + source of data.
+* Packages.
 
-         
+## class considerations
+
+Classes have members and methods.
+Each member could be considered a variable and documented similar to a `data.frame` variables. 
+Methods are special functions that operate in a special scope of the object.  
+In this way class documentation, at least for S4, Ref and R6 classes, contain documentation for functions and variables.
+
